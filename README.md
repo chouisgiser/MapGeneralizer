@@ -1,3 +1,5 @@
+
+
 # MT_GCNN
 
 The source code of the manuscript entitle "Move and remove: Multi-task learning for building simplification in vector maps with a graph convolutional neural network"
@@ -7,6 +9,7 @@ The source code of the manuscript entitle "Move and remove: Multi-task learning 
 * python 3.7
 * pytorch 1.11.0
 * torch-geometric 2.0.3
+* geopandas
 
 # Data description
 
